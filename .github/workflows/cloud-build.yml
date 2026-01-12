@@ -29,7 +29,7 @@ jobs:
       uses: actions/checkout@v4
       
     - name: Set up JDK 17
-      uses: actions/setup-java@v3
+      uses: actions/setup-java@v4
       with:
         java-version: '17'
         distribution: 'temurin'
@@ -38,7 +38,7 @@ jobs:
       uses: android-actions/setup-android@v3
       
     - name: Cache Gradle dependencies
-      uses: actions/cache@v3
+      uses: actions/cache@v4
       with:
         path: |
           ~/.gradle/caches
@@ -74,7 +74,7 @@ jobs:
         BUILD_TOOLS_VERSION: "34.0.0"
         
     - name: Upload APK Artifact
-      uses: actions/upload-artifact@v3
+      uses: actions/upload-artifact@v4
       with:
         name: azimuth-ai-apk-${{ inputs.build_type }}${{ inputs.sign_apk && inputs.build_type == 'release' && '-signed' || '' }}
         path: |
