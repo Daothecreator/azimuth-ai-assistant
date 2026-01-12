@@ -1,0 +1,143 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Azimuth AI</string>
+    
+    <!-- Главный экран -->
+    <string name="welcome_back">Добро пожаловать</string>
+    <string name="azimuth_ready">Azimuth AI готов помочь вам</string>
+    <string name="quick_actions">Быстрые действия</string>
+    <string name="chat">Чат</string>
+    <string name="voice">Голос</string>
+    <string name="models">Модели</string>
+    <string name="tools">Инструменты</string>
+    <string name="settings">Настройки</string>
+    <string name="active_model">Активная модель</string>
+    <string name="no_model_selected">Модель не выбрана</string>
+    <string name="recent_activity">Недавняя активность</string>
+    <string name="no_recent_activity">Нет недавней активности</string>
+    <string name="privacy_protected">Конфиденциальность защищена</string>
+    <string name="privacy_not_protected">Конфиденциальность не защищена</string>
+    <string name="all_data_encrypted">Все данные зашифрованы и обрабатываются локально</string>
+    <string name="enable_encryption">Включите шифрование для максимальной конфиденциальности</string>
+    
+    <!-- Экран чата -->
+    <string name="type_your_message">Введите ваше сообщение...</string>
+    <string name="send_message">Отправить сообщение</string>
+    <string name="more_options">Дополнительные опции</string>
+    <string name="clear_chat">Очистить чат</string>
+    <string name="save_chat">Сохранить чат</string>
+    <string name="no_model">Нет модели</string>
+    
+    <!-- Экран моделей -->
+    <string name="ai_models">ИИ Модели</string>
+    <string name="add_model">Добавить модель</string>
+    <string name="no_models_found">Модели не найдены</string>
+    <string name="download_or_import_models">Загрузите или импортируйте модели GGUF для начала работы</string>
+    <string name="download_models">Загрузить модели</string>
+    <string name="available_models">Доступные модели</string>
+    <string name="select">Выбрать</string>
+    <string name="view_details">Просмотреть детали</string>
+    <string name="type">Тип</string>
+    <string name="version">Версия</string>
+    <string name="size">Размер</string>
+    <string name="path">Путь</string>
+    <string name="capabilities">Возможности</string>
+    <string name="select_model">Выбрать модель</string>
+    <string name="cancel">Отмена</string>
+    <string name="back">Назад</string>
+    
+    <!-- Экран голосового чата -->
+    <string name="voice_chat">Голосовой чат</string>
+    <string name="tap_to_talk">Нажмите для разговора с ИИ</string>
+    <string name="no_model_for_voice">Нет модели для голоса</string>
+    <string name="select_model_for_voice_chat">Выберите модель с поддержкой голоса для начала голосового чата</string>
+    <string name="your_speech">Ваша речь</string>
+    <string name="no_speech_yet">Речь еще не записана</string>
+    <string name="listening">Слушаю...</string>
+    <string name="ai_response">Ответ ИИ</string>
+    <string name="no_response_yet">Ответа пока нет</string>
+    <string name="thinking">Думаю...</string>
+    <string name="processing_audio">Обработка аудио...</string>
+    <string name="recording_tap_to_stop">Запись... Нажмите для остановки</string>
+    <string name="tap_to_start_talking">Нажмите для начала разговора</string>
+    <string name="play_response">Проиграть ответ</string>
+    <string name="clear">Очистить</string>
+    <string name="voice_settings">Настройки голоса</string>
+    
+    <!-- Экран настроек -->
+    <string name="general">Основные</string>
+    <string name="theme">Тема</string>
+    <string name="system">Системная</string>
+    <string name="light">Светлая</string>
+    <string name="dark">Темная</string>
+    <string name="language">Язык</string>
+    <string name="ai_model">ИИ Модель</string>
+    <string name="model_parameters">Параметры модели</string>
+    <string name="voice">Голос</string>
+    <string name="privacy_security">Конфиденциальность и безопасность</string>
+    <string name="privacy_level">Уровень конфиденциальности</string>
+    <string name="encryption">Шифрование</string>
+    <string name="encrypt_all_data">Зашифровать все данные</string>
+    <string name="local_processing_only">Только локальная обработка</string>
+    <string name="process_all_data_locally">Обрабатывать все данные локально</string>
+    <string name="memory_location">Расположение памяти</string>
+    <string name="not_set">Не установлено</string>
+    <string name="select_folder">Выбрать папку</string>
+    <string name="mcp_enabled">MCP включен</string>
+    <string name="enable_model_control_protocol">Включить протокол управления моделью</string>
+    <string name="advanced">Расширенные</string>
+    <string name="about">О приложении</string>
+    <string name="azimuth_ai">Azimuth AI</string>
+    <string name="version_1_0_0">Версия 1.0.0</string>
+    <string name="privacy_focused_ai_assistant">ИИ-ассистент с акцентом на конфиденциальность</string>
+    <string name="privacy_settings">Настройки конфиденциальности</string>
+    <string name="privacy_settings_description">Настройте параметры конфиденциальности для максимальной безопасности</string>
+    <string name="ok">ОК</string>
+    <string name="save">Сохранить</string>
+    <string name="edit">Изменить</string>
+    <string name="open">Открыть</string>
+    
+    <!-- Экран инструментов -->
+    <string name="ai_tools">ИИ Инструменты</string>
+    <string name="code_generator">Генератор кода</string>
+    <string name="generate_code_in_various_programming_languages">Генерировать код на различных языках программирования</string>
+    <string name="image_generator">Генератор изображений</string>
+    <string name="create_images_from_text_descriptions">Создавать изображения из текстовых описаний</string>
+    <string name="web_search">Веб-поиск</string>
+    <string name="search_the_web_for_information">Искать информацию в интернете</string>
+    <string name="document_summarizer">Резюмировщик документов</string>
+    <string name="summarize_long_documents_and_texts">Резюмировать длинные документы и тексты</string>
+    <string name="language_translator">Переводчик</string>
+    <string name="translate_text_between_different_languages">Переводить текст между различными языками</string>
+    <string name="creative_writer">Творческий писатель</string>
+    <string name="generate_creative_stories_and_content">Создавать творческие истории и контент</string>
+    <string name="data_analysis">Анализ данных</string>
+    <string name="analyze_data_and_generate_insights">Анализировать данные и генерировать insights</string>
+    <string name="agent_builder">Конструктор агентов</string>
+    <string name="create_custom_ai_agents_for_specific_tasks">Создавать пользовательских ИИ-агентов для конкретных задач</string>
+    
+    <!-- Сообщения об ошибках -->
+    <string name="error_loading_models">Ошибка загрузки моделей</string>
+    <string name="error_sending_message">Ошибка отправки сообщения</string>
+    <string name="error_no_model_loaded">Модель не загружена</string>
+    <string name="error_processing_audio">Ошибка обработки аудио</string>
+    <string name="error_permission_not_granted">Разрешение не предоставлено</string>
+    
+    <!-- Панель управления -->
+    <string name="dashboard">Панель управления</string>
+    <string name="start_chat">Начать чат</string>
+    <string name="manage_models">Управление моделями</string>
+    <string name="voice_chat">Голосовой чат</string>
+    
+    <!-- Уровни конфиденциальности -->
+    <string name="privacy_level_minimal">Минимальный</string>
+    <string name="privacy_level_standard">Стандартный</string>
+    <string name="privacy_level_enhanced">Расширенный</string>
+    <string name="privacy_level_maximum">Максимальный</string>
+    
+    <!-- Описания уровней конфиденциальности -->
+    <string name="privacy_level_minimal_desc">Базовая защита конфиденциальности</string>
+    <string name="privacy_level_standard_desc">Стандартная конфиденциальность с небольшим сбором данных</string>
+    <string name="privacy_level_enhanced_desc">Расширенная конфиденциальность с минимальным сбором данных</string>
+    <string name="privacy_level_maximum_desc">Максимальная конфиденциальность, без сбора данных, полное шифрование</string>
+</resources>

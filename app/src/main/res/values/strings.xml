@@ -1,0 +1,135 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Azimuth AI</string>
+    
+    <!-- Main Screen -->
+    <string name="welcome_back">Welcome Back</string>
+    <string name="azimuth_ready">Azimuth AI is ready to assist you</string>
+    <string name="quick_actions">Quick Actions</string>
+    <string name="chat">Chat</string>
+    <string name="voice">Voice</string>
+    <string name="models">Models</string>
+    <string name="tools">Tools</string>
+    <string name="settings">Settings</string>
+    <string name="active_model">Active Model</string>
+    <string name="no_model_selected">No model selected</string>
+    <string name="recent_activity">Recent Activity</string>
+    <string name="no_recent_activity">No recent activity</string>
+    <string name="privacy_protected">Privacy Protected</string>
+    <string name="privacy_not_protected">Privacy Not Protected</string>
+    <string name="all_data_encrypted">All data is encrypted and processed locally</string>
+    <string name="enable_encryption">Enable encryption for maximum privacy</string>
+    
+    <!-- Chat Screen -->
+    <string name="type_your_message">Type your message...</string>
+    <string name="send_message">Send message</string>
+    <string name="more_options">More options</string>
+    <string name="clear_chat">Clear Chat</string>
+    <string name="save_chat">Save Chat</string>
+    <string name="no_model">No Model</string>
+    
+    <!-- Models Screen -->
+    <string name="ai_models">AI Models</string>
+    <string name="add_model">Add Model</string>
+    <string name="no_models_found">No Models Found</string>
+    <string name="download_or_import_models">Download or import GGUF models to get started</string>
+    <string name="download_models">Download Models</string>
+    <string name="active_model">Active Model</string>
+    <string name="available_models">Available Models</string>
+    <string name="select">Select</string>
+    <string name="view_details">View Details</string>
+    <string name="type">Type</string>
+    <string name="version">Version</string>
+    <string name="size">Size</string>
+    <string name="path">Path</string>
+    <string name="capabilities">Capabilities</string>
+    <string name="select_model">Select Model</string>
+    <string name="cancel">Cancel</string>
+    <string name="back">Back</string>
+    
+    <!-- Voice Screen -->
+    <string name="voice_chat">Voice Chat</string>
+    <string name="tap_to_talk">Tap to talk with AI</string>
+    <string name="no_model_for_voice">No Model for Voice</string>
+    <string name="select_model_for_voice_chat">Select a model with voice capabilities to start voice chat</string>
+    <string name="your_speech">Your Speech</string>
+    <string name="no_speech_yet">No speech recorded yet</string>
+    <string name="listening">Listening...</string>
+    <string name="ai_response">AI Response</string>
+    <string name="no_response_yet">No response yet</string>
+    <string name="thinking">Thinking...</string>
+    <string name="processing_audio">Processing audio...</string>
+    <string name="recording_tap_to_stop">Recording... Tap to stop</string>
+    <string name="tap_to_start_talking">Tap to start talking</string>
+    <string name="play_response">Play response</string>
+    <string name="clear">Clear</string>
+    <string name="voice_settings">Voice Settings</string>
+    
+    <!-- Settings Screen -->
+    <string name="general">General</string>
+    <string name="theme">Theme</string>
+    <string name="system">System</string>
+    <string name="light">Light</string>
+    <string name="dark">Dark</string>
+    <string name="language">Language</string>
+    <string name="ai_model">AI Model</string>
+    <string name="model_parameters">Model Parameters</string>
+    <string name="max_tokens">Max Tokens</string>
+    <string name="temperature">Temperature</string>
+    <string name="top_p">Top P</string>
+    <string name="voice">Voice</string>
+    <string name="voice_settings">Voice Settings</string>
+    <string name="privacy_security">Privacy & Security</string>
+    <string name="privacy_level">Privacy Level</string>
+    <string name="encryption">Encryption</string>
+    <string name="encrypt_all_data">Encrypt all data</string>
+    <string name="local_processing_only">Local Processing Only</string>
+    <string name="process_all_data_locally">Process all data locally</string>
+    <string name="memory_location">Memory Location</string>
+    <string name="not_set">Not set</string>
+    <string name="select_folder">Select Folder</string>
+    <string name="mcp_enabled">MCP Enabled</string>
+    <string name="enable_model_control_protocol">Enable Model Control Protocol</string>
+    <string name="advanced">Advanced</string>
+    <string name="about">About</string>
+    <string name="azimuth_ai">Azimuth AI</string>
+    <string name="version_1_0_0">Version 1.0.0</string>
+    <string name="privacy_focused_ai_assistant">Privacy-focused AI Assistant</string>
+    <string name="privacy_settings">Privacy Settings</string>
+    <string name="privacy_settings_description">Configure your privacy preferences for maximum security</string>
+    <string name="ok">OK</string>
+    <string name="save">Save</string>
+    <string name="edit">Edit</string>
+    <string name="open">Open</string>
+    
+    <!-- Tools Screen -->
+    <string name="code_generator">Code Generator</string>
+    <string name="generate_code_in_various_programming_languages">Generate code in various programming languages</string>
+    <string name="image_generator">Image Generator</string>
+    <string name="create_images_from_text_descriptions">Create images from text descriptions</string>
+    <string name="web_search">Web Search</string>
+    <string name="search_the_web_for_information">Search the web for information</string>
+    <string name="document_summarizer">Document Summarizer</string>
+    <string name="summarize_long_documents_and_texts">Summarize long documents and texts</string>
+    <string name="language_translator">Language Translator</string>
+    <string name="translate_text_between_different_languages">Translate text between different languages</string>
+    <string name="creative_writer">Creative Writer</string>
+    <string name="generate_creative_stories_and_content">Generate creative stories and content</string>
+    <string name="data_analysis">Data Analysis</string>
+    <string name="analyze_data_and_generate_insights">Analyze data and generate insights</string>
+    <string name="agent_builder">Agent Builder</string>
+    <string name="create_custom_ai_agents_for_specific_tasks">Create custom AI agents for specific tasks</string>
+    
+    <!-- Error Messages -->
+    <string name="error_loading_models">Error loading models</string>
+    <string name="error_sending_message">Error sending message</string>
+    <string name="error_no_model_loaded">No AI model is loaded</string>
+    <string name="error_processing_audio">Error processing audio</string>
+    <string name="error_permission_not_granted">Permission not granted</string>
+    
+    <!-- Dashboard -->
+    <string name="dashboard">Dashboard</string>
+    <string name="start_chat">Start Chat</string>
+    <string name="manage_models">Manage Models</string>
+    <string name="voice_chat">Voice Chat</string>
+</resources>
